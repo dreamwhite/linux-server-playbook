@@ -140,3 +140,8 @@ Start with [Troubleshooting](docs/10-troubleshooting.md). Use the provider conso
 - [Docker Engine installation for Ubuntu](https://docs.docker.com/engine/install/ubuntu/)
 - [OpenSSH manuals](https://www.openssh.com/manual.html)
 - [Consolidated references](appendix/references.md)
+
+## License
+
+This repository uses the SPDX short-form declaration
+[`SPDX-License-Identifier: MIT`](LICENSE).
